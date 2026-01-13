@@ -1,0 +1,44 @@
+body {
+  display: flex;
+  justify-content: center;
+  background-color: paleturquoise;
+}
+.game {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-top: 50px;
+}
+.component {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  align-items: start;
+  width: 50vw;
+}
+.cards {
+  display: flex;
+  justify-content: center;
+  padding: 1px 1px 1px 1px;
+  height: 20vh;
+  border-radius: 12px 12px 12px 12px;
+  box-shadow: 5px 5px 5px rgba(105, 214, 228, 0.9);
+}
+.img {
+  width: 100%;
+  border-radius: 12px 12px 12px 12px;
+  border: solid rgb(105, 214, 228);
+}
+.restart {
+  align-items: center;
+  padding: 12px 12px 12px 12px;
+  margin-top: 23px;
+  border-radius: 22px;
+  border: solid rgb(232, 157, 182);
+  color: black;
+  background-color: plum;
+  font-weight: bold;
+  font-size: 16px;
+  box-shadow: 5px 5px 5px rgba(105, 214, 228, 0.9);
+}
